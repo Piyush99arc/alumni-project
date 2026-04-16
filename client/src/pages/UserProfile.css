@@ -1,0 +1,179 @@
+.user-profile-container {
+  background-color: #f5f7fa;
+  min-height: calc(100vh - 70px);
+}
+
+.profile-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.profile-header {
+  padding: 30px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  border-bottom: 1px solid #eee;
+}
+
+.profile-picture {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0066cc;
+  flex-shrink: 0;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-info h1 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 24px;
+}
+
+.headline {
+  color: #0066cc;
+  margin: 5px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.location {
+  color: #999;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.department {
+  color: #666;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.graduation {
+  color: #666;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.profile-details {
+  padding: 30px;
+}
+
+.detail-section {
+  margin-bottom: 30px;
+}
+
+.detail-section h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 18px;
+  border-bottom: 2px solid #0066cc;
+  padding-bottom: 10px;
+}
+
+.detail-section p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  background-color: #e6f0ff;
+  color: #0066cc;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.experience-item {
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.experience-item h4 {
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.company {
+  color: #0066cc;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.date {
+  color: #999;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.education-item {
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.education-item h4 {
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.degree {
+  color: #666;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.loading {
+  text-align: center;
+  color: #999;
+  padding: 40px;
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.error-message {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 5px;
+  margin: 20px;
+}
+
+@media (max-width: 600px) {
+  .profile-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile-picture {
+    width: 100px;
+    height: 100px;
+  }
+
+  .profile-info h1 {
+    font-size: 20px;
+  }
+}
